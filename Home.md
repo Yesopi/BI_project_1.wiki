@@ -1,6 +1,6 @@
 ## Proyecto 1 de analítica de textos 
 
-**Integrantes: **
+**Integrantes:**
 
 * Yesid Steven Piñeros Piñeros.
 * 
