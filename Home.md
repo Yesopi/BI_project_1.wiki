@@ -7,3 +7,4 @@
 * 
 ### **Indice:**
 * [Sección 1: Documentación del proceso de aprendizaje automático](https://github.com/Yesopi/BI_project_1/wiki/Secci%C3%B3n-1-Documentaci%C3%B3n-del-proceso-de-aprendizaje-autom%C3%A1tico.)
+* [Sección 2: Entendimiento y preparación de los datos](https://github.com/Yesopi/BI_project_1/wiki/Secci%C3%B3n-2-(entendimiento-y-preparaci%C3%B3n-de-los-datos))
