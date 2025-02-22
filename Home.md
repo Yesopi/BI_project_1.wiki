@@ -10,4 +10,4 @@
 * [Video sustentación]
 * [Datos de prueba con la etiqueta asignada por el modelo que seleccionamos (XGBoost)]
 ### **Otros entregables:**
-*[Conjunto de datos resultado de la fase de entendimiento y preparación de los datos.]
+* [Conjunto de datos resultado de la fase de entendimiento y preparación de los datos.]
