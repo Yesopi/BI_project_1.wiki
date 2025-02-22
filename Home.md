@@ -3,8 +3,8 @@
 ### **Integrantes:**
 
 * Yesid Steven Piñeros Piñeros.
-* 
-* 
+* Juan David Guevara
+* Esteban Orjuela
 ### **Entregables:**
 * [Documento]
 * [Video sustentación]
