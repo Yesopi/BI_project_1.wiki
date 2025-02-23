@@ -9,5 +9,6 @@
 * [Documento]
 * [Video sustentación]
 * [Datos de prueba con la etiqueta asignada por el modelo que seleccionamos (XGBoost)](https://github.com/Yesopi/BI_project_1/blob/main/results/fake_news_test.csv)
+
 ### **Otros entregables:**
 * [Conjunto de datos resultado de la fase de entendimiento y preparación de los datos.] (https://github.com/Yesopi/BI_project_1/blob/main/results/text_limpio.csv)
