@@ -7,7 +7,7 @@
 * Esteban Orjuela
 ### **Entregables:**
 * [Documento]
-* [Video sustentación]
+* [Video sustentación](https://github.com/Yesopi/BI_project_1/blob/main/sustentacion.mp4)
 * [Datos de prueba con la etiqueta asignada por el modelo que seleccionamos (XGBoost)](https://github.com/Yesopi/BI_project_1/blob/main/results/fake_news_test.csv)
 
 ### **Otros entregables:**
