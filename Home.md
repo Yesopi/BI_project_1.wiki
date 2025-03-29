@@ -24,3 +24,4 @@
 ### Entregables:
 
 [Video utilizando la aplicación](https://github.com/Yesopi/BI_project_1/blob/main/etapa%202/video_uso.mp4)
+[Informe](https://github.com/Yesopi/BI_project_1/blob/main/etapa%202/InformeEtapa2.pdf)
