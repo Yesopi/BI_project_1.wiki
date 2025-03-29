@@ -19,7 +19,7 @@
 ## Etapa 2:
 
 > [!IMPORTANT]
-> Se recomienda ampliamente ejecutar el (notebook)[https://github.com/Yesopi/BI_project_1/blob/main/etapa%202/text_classifier_app/app/data/notebooks/create_pipeline.ipynb] (entre 8 y 12 minutos) en JupyterLab de Anaconda, pues el modelo joblib utiliza la librería PosixPath o WindowsPath dependiendo del sistema operativo en el que se haya creado, por lo que podría no funcionar correctamente.
+> Se recomienda ampliamente ejecutar el [notebook](https://github.com/Yesopi/BI_project_1/blob/main/etapa%202/text_classifier_app/app/data/notebooks/create_pipeline.ipynb) (entre 8 y 12 minutos) en JupyterLab de Anaconda, pues el modelo joblib utiliza la librería PosixPath o WindowsPath dependiendo del sistema operativo en el que se haya creado, por lo que podría no funcionar correctamente.
 
 ### Entregables:
 
